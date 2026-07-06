@@ -1,0 +1,1 @@
+CPU YOLOv8 latency: 26377.7 ms
